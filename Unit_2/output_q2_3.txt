@@ -1,0 +1,162 @@
+
+=== SCIENTIFIC CALCULATOR ===
+ 1. Add
+ 2. Subtract
+ 3. Multiply
+ 4. Divide
+ 5. Power
+ 6. Square root
+ 7. Natural log
+ 8. sin (degrees)
+ 9. cos (degrees)
+10. tan (degrees)
+11. Show history
+ 0. Exit
+Choose: 1
+Enter first number: 10
+Enter second number: 5
+  Result: 15.0
+  [AUDIT] attempt #1 -> OK | valid so far: 1
+
+=== SCIENTIFIC CALCULATOR ===
+ 1. Add
+ 2. Subtract
+ 3. Multiply
+ 4. Divide
+ 5. Power
+ 6. Square root
+ 7. Natural log
+ 8. sin (degrees)
+ 9. cos (degrees)
+10. tan (degrees)
+11. Show history
+ 0. Exit
+Choose: 4
+Enter first number: 5
+Enter second number: 0
+  ZeroDivisionError: division by zero is not allowed.
+  [AUDIT] attempt #2 -> FAILED | valid so far: 1
+
+=== SCIENTIFIC CALCULATOR ===
+ 1. Add
+ 2. Subtract
+ 3. Multiply
+ 4. Divide
+ 5. Power
+ 6. Square root
+ 7. Natural log
+ 8. sin (degrees)
+ 9. cos (degrees)
+10. tan (degrees)
+11. Show history
+ 0. Exit
+Choose: 6
+Enter number: -4
+  Custom error: Cannot take square root of negative number -4.0
+  [AUDIT] attempt #3 -> FAILED | valid so far: 1
+
+=== SCIENTIFIC CALCULATOR ===
+ 1. Add
+ 2. Subtract
+ 3. Multiply
+ 4. Divide
+ 5. Power
+ 6. Square root
+ 7. Natural log
+ 8. sin (degrees)
+ 9. cos (degrees)
+10. tan (degrees)
+11. Show history
+ 0. Exit
+Choose: 7
+Enter number: 0
+  Custom error: Logarithm undefined for 0.0
+  [AUDIT] attempt #4 -> FAILED | valid so far: 1
+
+=== SCIENTIFIC CALCULATOR ===
+ 1. Add
+ 2. Subtract
+ 3. Multiply
+ 4. Divide
+ 5. Power
+ 6. Square root
+ 7. Natural log
+ 8. sin (degrees)
+ 9. cos (degrees)
+10. tan (degrees)
+11. Show history
+ 0. Exit
+Choose: 5
+Enter first number: 10
+Enter second number: 1000
+  OverflowError: result is too large.
+  [AUDIT] attempt #5 -> FAILED | valid so far: 1
+
+=== SCIENTIFIC CALCULATOR ===
+ 1. Add
+ 2. Subtract
+ 3. Multiply
+ 4. Divide
+ 5. Power
+ 6. Square root
+ 7. Natural log
+ 8. sin (degrees)
+ 9. cos (degrees)
+10. tan (degrees)
+11. Show history
+ 0. Exit
+Choose: 8
+Enter number: 30
+  Result: 0.5
+  [AUDIT] attempt #6 -> OK | valid so far: 2
+
+=== SCIENTIFIC CALCULATOR ===
+ 1. Add
+ 2. Subtract
+ 3. Multiply
+ 4. Divide
+ 5. Power
+ 6. Square root
+ 7. Natural log
+ 8. sin (degrees)
+ 9. cos (degrees)
+10. tan (degrees)
+11. Show history
+ 0. Exit
+Choose: 1
+Enter first number: abc
+  ValueError: invalid number or math domain error (could not convert string to float: 'abc')
+  [AUDIT] attempt #7 -> FAILED | valid so far: 2
+
+=== SCIENTIFIC CALCULATOR ===
+ 1. Add
+ 2. Subtract
+ 3. Multiply
+ 4. Divide
+ 5. Power
+ 6. Square root
+ 7. Natural log
+ 8. sin (degrees)
+ 9. cos (degrees)
+10. tan (degrees)
+11. Show history
+ 0. Exit
+Choose: 11
+  1. Add            10.0 + 5.0 = 15.0
+  2. sin (degrees)  sin (degrees)(30.0) = 0.5
+
+=== SCIENTIFIC CALCULATOR ===
+ 1. Add
+ 2. Subtract
+ 3. Multiply
+ 4. Divide
+ 5. Power
+ 6. Square root
+ 7. Natural log
+ 8. sin (degrees)
+ 9. cos (degrees)
+10. tan (degrees)
+11. Show history
+ 0. Exit
+Choose: 0
+Exiting. Total valid calculations: 2

@@ -1,0 +1,19 @@
+==============================================================
+                    MONTHLY PAYROLL REPORT                    
+==============================================================
+ID     Name            Dept          Type            Salary
+--------------------------------------------------------------
+E001   Dr. Anita Rao   Physics       Full-Time   109,000.00
+E002   Prof. Sunil Rai Maths         Full-Time   138,150.00
+E003   Meena Shah      English       Part-Time    48,000.00
+E004   Karan Verma     CS            Part-Time    45,000.00
+E005   Riya Das        CS            Intern       13,800.00
+E006   Aman Gupta      Library       Intern        9,600.00
+--------------------------------------------------------------
+TOTAL EXPENDITURE                                   363,550.00
+==============================================================
+
+Salary by employee type:
+  Full-Time   247,150.00
+  Part-Time    93,000.00
+  Intern       23,400.00

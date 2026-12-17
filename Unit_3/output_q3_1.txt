@@ -1,0 +1,63 @@
+
+===== BANK MENU =====
+1 Create account   2 Deposit   3 Withdraw   4 Transfer
+5 Statement        6 List all  7 Change interest rate   8 Add monthly interest   0 Exit
+Choose: Account number (8-12 digits): Holder name: Opening balance: Overdraft limit (0 for none):   Account created.
+
+===== BANK MENU =====
+1 Create account   2 Deposit   3 Withdraw   4 Transfer
+5 Statement        6 List all  7 Change interest rate   8 Add monthly interest   0 Exit
+Choose: Account number (8-12 digits): Holder name: Opening balance: Overdraft limit (0 for none):   Account created.
+
+===== BANK MENU =====
+1 Create account   2 Deposit   3 Withdraw   4 Transfer
+5 Statement        6 List all  7 Change interest rate   8 Add monthly interest   0 Exit
+Choose: Account number: Amount:   Deposited. New balance: 1300.0
+
+===== BANK MENU =====
+1 Create account   2 Deposit   3 Withdraw   4 Transfer
+5 Statement        6 List all  7 Change interest rate   8 Add monthly interest   0 Exit
+Choose: Account number: Amount:   Error: Overdraft protection: insufficient funds (limit 500.0).
+
+===== BANK MENU =====
+1 Create account   2 Deposit   3 Withdraw   4 Transfer
+5 Statement        6 List all  7 Change interest rate   8 Add monthly interest   0 Exit
+Choose: From account: To account: Amount:   Transfer successful.
+
+===== BANK MENU =====
+1 Create account   2 Deposit   3 Withdraw   4 Transfer
+5 Statement        6 List all  7 Change interest rate   8 Add monthly interest   0 Exit
+Choose: New rate (%):   Rate updated to 4.0
+
+===== BANK MENU =====
+1 Create account   2 Deposit   3 Withdraw   4 Transfer
+5 Statement        6 List all  7 Change interest rate   8 Add monthly interest   0 Exit
+Choose: Account number:   Interest credited: 3.5
+
+===== BANK MENU =====
+1 Create account   2 Deposit   3 Withdraw   4 Transfer
+5 Statement        6 List all  7 Change interest rate   8 Add monthly interest   0 Exit
+Choose: Account number: 
+Statement for Asha (12345678)
+Time                 Type              Amount     Balance  Note
+2026-12-17 16:02:56  OPEN             1000.00     1000.00  
+2026-12-17 16:02:56  DEPOSIT           300.00     1300.00  
+2026-12-17 16:02:56  TRANSFER-OUT      250.00     1050.00  to 87654321
+2026-12-17 16:02:56  INTEREST            3.50     1053.50  
+
+===== BANK MENU =====
+1 Create account   2 Deposit   3 Withdraw   4 Transfer
+5 Statement        6 List all  7 Change interest rate   8 Add monthly interest   0 Exit
+Choose:   12345678 | Asha         | Balance: 1,053.50
+  87654321 | Ravi         | Balance: 450.00
+  Total accounts: 2 | Interest rate: 4.0%
+
+===== BANK MENU =====
+1 Create account   2 Deposit   3 Withdraw   4 Transfer
+5 Statement        6 List all  7 Change interest rate   8 Add monthly interest   0 Exit
+Choose: Account number (8-12 digits): Holder name: Opening balance: Overdraft limit (0 for none):   Error: Account number must be 8-12 digits.
+
+===== BANK MENU =====
+1 Create account   2 Deposit   3 Withdraw   4 Transfer
+5 Statement        6 List all  7 Change interest rate   8 Add monthly interest   0 Exit
+Choose: Goodbye!

@@ -1,0 +1,106 @@
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime check & prime factors
+2. Armstrong & Palindrome check
+3. GCD & LCM
+4. Numeric pyramid pattern
+5. (Reserved for future option)
+0. Exit
+Choose an option: x
+  Invalid choice, try again.
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime check & prime factors
+2. Armstrong & Palindrome check
+3. GCD & LCM
+4. Numeric pyramid pattern
+5. (Reserved for future option)
+0. Exit
+Choose an option: 1
+Enter a number (>= 2): 60
+  60 is NOT a prime number.
+  Prime factors of 60: [2, 2, 3, 5]
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime check & prime factors
+2. Armstrong & Palindrome check
+3. GCD & LCM
+4. Numeric pyramid pattern
+5. (Reserved for future option)
+0. Exit
+Choose an option: 1
+Enter a number (>= 2): 97
+  97 is a prime number.
+  Prime factors of 97: [97]
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime check & prime factors
+2. Armstrong & Palindrome check
+3. GCD & LCM
+4. Numeric pyramid pattern
+5. (Reserved for future option)
+0. Exit
+Choose an option: 2
+Enter a non-negative number: 153
+  153 is an Armstrong number.
+  153 is NOT a Palindrome.
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime check & prime factors
+2. Armstrong & Palindrome check
+3. GCD & LCM
+4. Numeric pyramid pattern
+5. (Reserved for future option)
+0. Exit
+Choose an option: 2
+Enter a non-negative number: 121
+  121 is NOT an Armstrong number (digit-power sum = 10).
+  121 is a Palindrome.
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime check & prime factors
+2. Armstrong & Palindrome check
+3. GCD & LCM
+4. Numeric pyramid pattern
+5. (Reserved for future option)
+0. Exit
+Choose an option: 3
+Enter first number (>= 1): 12
+Enter second number (>= 1): 18
+  GCD(12, 18) = 6
+  LCM(12, 18) = 36
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime check & prime factors
+2. Armstrong & Palindrome check
+3. GCD & LCM
+4. Numeric pyramid pattern
+5. (Reserved for future option)
+0. Exit
+Choose an option: 4
+Enter number of rows (1-15): 5
+    1 
+   1 2 
+  1 2 3 
+ 1 2 3 4 
+1 2 3 4 5 
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime check & prime factors
+2. Armstrong & Palindrome check
+3. GCD & LCM
+4. Numeric pyramid pattern
+5. (Reserved for future option)
+0. Exit
+Choose an option: 5
+  Option 5 is not implemented yet.
+
+===== NUMBER THEORY & PATTERN SUITE =====
+1. Prime check & prime factors
+2. Armstrong & Palindrome check
+3. GCD & LCM
+4. Numeric pyramid pattern
+5. (Reserved for future option)
+0. Exit
+Choose an option: 0
+Goodbye!

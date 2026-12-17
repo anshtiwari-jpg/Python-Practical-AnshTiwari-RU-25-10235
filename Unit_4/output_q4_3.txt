@@ -1,0 +1,46 @@
+Shape of matrix : (30, 4)
+Shape of weekly : (3, 10, 4)
+Invalid entries : 3
+
+Column medians used for replacement: [283.57 295.35 282.31 352.11]
+Invalid entries after cleaning: 0
+
+--- Row-wise (per day) ---
+Sum (first 5 days) : [1507.52 1446.81 1150.43 1180.94 1231.08]
+Mean(first 5 days) : [376.88 361.7  287.61 295.24 307.77]
+Best store per day (argmax, first 5): ['Store C', 'Store B', 'Store D', 'Store B', 'Store C']
+
+--- Column-wise (per store) ---
+Sum    : [8735.78 9112.78 8673.41 9554.92]
+Mean   : [291.19 303.76 289.11 318.5 ]
+Std    : [112.39  98.63  99.98 118.29]
+Argmax (best day, 1-based): [26  2  6 26]
+
+--- Slices ---
+Block 2 (days 11-20), Store C sales: [380.11 282.31 179.96 382.07 155.92 326.09 323.68 185.83 123.32 322.81]
+First 5 days, Stores B & C:
+ [[275.55 443.44]
+ [490.25 404.46]
+ [280.15 248.32]
+ [429.1  277.37]
+ [125.53 431.05]]
+Mean of each 10-day block per store:
+ [[266.25 293.19 345.61 341.31]
+ [327.15 314.72 266.21 261.84]
+ [280.18 303.36 255.52 352.33]]
+
+90th percentile = 433.90; outliers (12): [441.36 442.65 443.44 457.25 461.04 463.43 470.71 484.76 487.   487.67 488.28 490.25]
+Outlier positions (day, store): [(1, 'Store C'), (2, 'Store B'), (3, 'Store D'), (6, 'Store C'), (6, 'Store D'), (8, 'Store D'), (19, 'Store A'), (25, 'Store D'), (26, 'Store A'), (26, 'Store D'), (28, 'Store B'), (29, 'Store D')]
+
+Percentage share of each store's monthly total (first 3 days):
+ [[4.69 3.02 5.11 3.97]
+ [1.58 5.38 4.66 4.34]
+ [1.73 3.07 2.86 4.93]]
+Sales with 18% tax (first 3 days):
+ [[483.3  325.15 523.26 447.16]
+ [162.45 578.5  477.26 489.03]
+ [178.47 330.58 293.02 555.44]]
+Z-score normalized (first 3 days):
+ [[ 1.05 -0.29  1.54  0.51]
+ [-1.37  1.89  1.15  0.81]
+ [-1.25 -0.24 -0.41  1.29]]

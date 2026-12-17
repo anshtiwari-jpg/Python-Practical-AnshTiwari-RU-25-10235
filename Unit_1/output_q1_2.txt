@@ -1,0 +1,23 @@
+Enter a multi-word paragraph: Madam saw a level racecar. Mail me at johndoe@gmail.com or call 9876543210!
+Enter a candidate password: Hello World1
+
+----- TEXT FORENSICS REPORT -----
+Word count     : 12
+Sentence count : 2
+Character breakdown:
+  Uppercase : 2
+  Lowercase : 48
+  Digits    : 10
+  Special   : 4
+  Spaces    : 11
+Palindrome words : ['level', 'madam', 'racecar']
+Reversed words   : ['madaM', 'was', 'a', 'level', 'racecar', 'liaM', 'em', 'ta', 'moc.liamg@eodnhoj', 'ro', 'llac', '0123456789']
+Masked preview   : Madam saw a level racecar. Mail me at jo*****@gmail.com or call *******210!
+
+----- PASSWORD POLICY AUDIT -----
+  [PASS] Length >= 10
+  [PASS] Has both upper and lower case
+  [PASS] Contains a digit
+  [FAIL] Contains a symbol
+  [FAIL] Contains no spaces
+Strength score: 3/5 (Fair)

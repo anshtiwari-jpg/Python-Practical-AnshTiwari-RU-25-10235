@@ -1,0 +1,83 @@
+
+1. Show inventory  2. Add to cart  3. View cart  4. Checkout  5. Exit
+Choose: 1
+----------------------------------------------------------------
+Code   Name          Category          Price   Stock
+----------------------------------------------------------------
+P101   Notebook      Stationery        60.00     100
+P102   Pen Pack      Stationery       120.00      80
+P201   Rice 5kg      Grocery          450.00      40
+P202   Olive Oil     Grocery          650.00      25
+P301   Headphones    Electronics     1800.00      15
+P302   Power Bank    Electronics     1500.00      20
+----------------------------------------------------------------
+
+1. Show inventory  2. Add to cart  3. View cart  4. Checkout  5. Exit
+Choose: 2
+Enter product code: P102
+Enter quantity: 30
+  Added 30 x Pen Pack.
+
+1. Show inventory  2. Add to cart  3. View cart  4. Checkout  5. Exit
+Choose: 2
+Enter product code: P202
+Enter quantity: 10
+  Added 10 x Olive Oil.
+
+1. Show inventory  2. Add to cart  3. View cart  4. Checkout  5. Exit
+Choose: 2
+Enter product code: P999
+  Unknown product code.
+
+1. Show inventory  2. Add to cart  3. View cart  4. Checkout  5. Exit
+Choose: 2
+Enter product code: P101
+Enter quantity: abc
+  Quantity must be a whole number.
+
+1. Show inventory  2. Add to cart  3. View cart  4. Checkout  5. Exit
+Choose: 3
+  P102 Pen Pack       x30   = Rs. 3,600.00
+  P202 Olive Oil      x10   = Rs. 6,500.00
+
+1. Show inventory  2. Add to cart  3. View cart  4. Checkout  5. Exit
+Choose: 4
+
+================================================================
+                         RETAIL INVOICE                         
+Date/Time: 17-12-2026 15:53:31
+================================================================
+Item              Qty        Rate        Amount
+----------------------------------------------------------------
+Pen Pack           30      120.00       3600.00
+Olive Oil          10      650.00       6500.00
+----------------------------------------------------------------
+Subtotal                                           Rs. 10,100.00
+Tier discount (10%)                               - Rs. 1,010.00
+Promo item discount (5%)                            - Rs. 505.00
+GST (18%)                                         + Rs. 1,545.30
+Grand total (rounded up)                           Rs. 10,131.00
+================================================================
+Unique categories purchased : ['Grocery', 'Stationery']
+Promo categories matched    : ['Grocery']
+Categories (bought | promo) : ['Beauty', 'Grocery', 'Stationery']
+Promo items bought          : ['P102', 'P202']
+Promo items you missed      : ['P302']
+(math.ceil rounding applied: 0.70 added)
+
+1. Show inventory  2. Add to cart  3. View cart  4. Checkout  5. Exit
+Choose: 1
+----------------------------------------------------------------
+Code   Name          Category          Price   Stock
+----------------------------------------------------------------
+P101   Notebook      Stationery        60.00     100
+P102   Pen Pack      Stationery       120.00      50
+P201   Rice 5kg      Grocery          450.00      40
+P202   Olive Oil     Grocery          650.00      15
+P301   Headphones    Electronics     1800.00      15
+P302   Power Bank    Electronics     1500.00      20
+----------------------------------------------------------------
+
+1. Show inventory  2. Add to cart  3. View cart  4. Checkout  5. Exit
+Choose: 5
+Thank you for shopping!
